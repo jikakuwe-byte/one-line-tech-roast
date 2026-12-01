@@ -27,7 +27,7 @@
 
 /** A one-line roast of technology. */
 function roastLine(): string {
-  // One line, 109 characters: the intervention is the addiction, and the
+  // One line, 102 characters: the intervention is the addiction, and the
   // congratulation is the notification itself.
   const line =
     "My digital wellbeing app just pushed a notification congratulating me on 9 hours of screen time today.";
